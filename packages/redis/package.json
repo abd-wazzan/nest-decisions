@@ -64,6 +64,6 @@
   "devDependencies": {
     "@nest-decisions/core": "workspace:*",
     "@nest-decisions/testing": "workspace:*",
-    "ioredis": "^6.0.0"
+    "ioredis": "^6.1.1"
   }
 }
