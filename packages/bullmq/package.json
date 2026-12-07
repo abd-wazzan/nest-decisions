@@ -64,6 +64,6 @@
     "@nest-decisions/core": "workspace:*",
     "@nest-decisions/testing": "workspace:*",
     "bullmq": "^6.3.11",
-    "ioredis": "^6.0.0"
+    "ioredis": "^6.1.1"
   }
 }
